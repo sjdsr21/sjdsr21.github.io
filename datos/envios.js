@@ -1,4 +1,4 @@
-window.TASAS = { bcv: 936.3518, fecha: "07/12/2026" };
+window.TASAS = { bcv: 936.9604, fecha: "08/12/2026" };
 window.MULTIPLICADOR_ENVIO = 1;
 window.HORQUILLA = 0.3;
 window.ZONAS = {
