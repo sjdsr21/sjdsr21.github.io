@@ -63,6 +63,7 @@ export function matchesCategory(record,category){
 
 export function resolveCategory(category,type='',record=null){
   if(record)return {category:record.category,type:''};
+  if((!category||category==='maderas')&&['madera entintada','madera-entintada'].includes(normalize(type)))return {category:'madera-entintada',type:''};
   if(category==='acabados')return {category:'otros',type:''};
   if(category==='revestimientos'&&['madera-solida','Paneles de madera sólida'].includes(type))return {category,type:'wall-panels'};
   if(category==='maderas'&&type==='Paneles ranurados de madera sólida')return {category:'revestimientos',type:'wall-panels'};
@@ -77,8 +78,8 @@ const definitions={
   maderas:[
     {value:'Madera sólida',label:'Maderas sólidas'},
     {value:'Alistonados',label:'Alistonados'},
-    {value:'Machihembrados',label:'Machihembrados'},
-    {value:'Madera entintada',label:'Madera entintada'}
+    {value:'Machihembrados',label:'Machihembrados'}
+
   ],
   // Chapas y compuestos se presenta sin subdivisiones.
   tableros:[],
@@ -177,6 +178,9 @@ export function boardType(record){
  return 'Compuestos';
 }
 export function orderByType(category,records){
+  if(category==='madera-entintada')return records.slice().sort((a,b)=>
+    Number(!!b.workshopFinish)-Number(!!a.workshopFinish) ||
+    (a.workshopFinish && b.workshopFinish ? (b.addedAt||'').localeCompare(a.addedAt||'') : 0));
   if(category==='tableros')return records.slice().sort((a,b)=>boardTypeOrder.indexOf(boardType(a))-boardTypeOrder.indexOf(boardType(b)));
   if(category==='otros')return otherCategories.flatMap(id=>orderByType(id,records.filter(r=>r.category===id)));
   if(category==='revestimientos'){const order=['Paneles de madera sólida','Wall panels','Ranurados','Flat wall panels','Láminas de PVC','Paneles autoadhesivos'];return records.slice().sort((a,b)=>order.indexOf(a.family)-order.indexOf(b.family));}

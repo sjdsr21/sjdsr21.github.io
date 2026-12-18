@@ -1,12 +1,18 @@
 {
   "version": 1,
-  "updated": "2026-11-21",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "maderas",
       "name": "Maderas sólidas",
       "intro": "Las maderas con las que trabajamos. La veta, el tono y el peso cambian el carácter de una pieza.",
       "note": "Cada tabla es diferente. Confirmamos lote, dimensiones y acabado al elegir."
+    },
+    {
+      "id": "madera-entintada",
+      "name": "Madera entintada",
+      "intro": "Acabados de Prototipo Ago y tonos de la carta ICA Iridea Color.",
+      "note": "La madera y la iluminación influyen en el resultado. Confirma el tono en una muestra física."
     },
     {
       "id": "tableros",
@@ -38424,9 +38430,53 @@
       "designName": "Cerezo"
     },
     {
+      "id": "verde-armonia",
+      "name": "Verde Armonía",
+      "category": "madera-entintada",
+      "family": "Madera entintada",
+      "brand": "Prototipo Ago",
+      "workshopFinish": true,
+      "addedAt": "2026-12-18",
+      "aliases": [
+        "Verde oliva",
+        "Fenólico de pino",
+        "Entintado verde"
+      ],
+      "pattern": "Veta de madera",
+      "finish": "Entintado",
+      "description": "Verde oliva apagado sobre fenólico de pino. La tinta deja a la vista los nudos y las líneas doradas de la veta.",
+      "use": "Para cubiertas, frentes y otras superficies donde quieras conservar el dibujo de la madera bajo el color.",
+      "care": "El tono varía con la madera y la luz. Conviene revisar una muestra seca sobre el tablero elegido.",
+      "translations": {
+        "en": {
+          "name": "Verde Armonía",
+          "category": "Stained wood",
+          "family": "Stained wood",
+          "finish": "Stain",
+          "description": "Muted olive green on phenolic pine plywood, with visible knots and golden grain.",
+          "use": "For tops and fronts where the wood grain remains visible through the colour.",
+          "care": "Check a dry sample on the chosen panel under the intended lighting."
+        }
+      },
+      "imageKind": "Recreación digital",
+      "imageNote": "Muestra digital basada en fotografías de una pieza de Prototipo Ago. El color es orientativo.",
+      "image": {
+        "src": "muestras/verde-armonia.webp",
+        "width": 1774,
+        "height": 887,
+        "srcset": "muestras/verde-armonia-480.webp 480w, muestras/verde-armonia.webp 1774w"
+      },
+      "sourceLinks": [],
+      "textureId": "acabado-verde-armonia-fenolico-pino",
+      "appId": null,
+      "market": "Acabado del taller",
+      "international": false,
+      "availability": "Por confirmar sobre la madera elegida."
+    },
+    {
       "id": "ica-iridea-4382",
       "name": "INK10P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK10P40",
@@ -38441,7 +38491,7 @@
       "translations": {
         "en": {
           "name": "INK10P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38480,7 +38530,7 @@
     {
       "id": "ica-iridea-4394",
       "name": "INK10P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK10P15",
@@ -38495,7 +38545,7 @@
       "translations": {
         "en": {
           "name": "INK10P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38534,7 +38584,7 @@
     {
       "id": "ica-iridea-4391",
       "name": "INK10P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK10P5",
@@ -38549,7 +38599,7 @@
       "translations": {
         "en": {
           "name": "INK10P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38588,7 +38638,7 @@
     {
       "id": "ica-iridea-4386",
       "name": "INK10P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK10P2",
@@ -38603,7 +38653,7 @@
       "translations": {
         "en": {
           "name": "INK10P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38642,7 +38692,7 @@
     {
       "id": "ica-iridea-4384",
       "name": "INK10PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK10PB1005",
@@ -38657,7 +38707,7 @@
       "translations": {
         "en": {
           "name": "INK10PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38696,7 +38746,7 @@
     {
       "id": "ica-iridea-5472",
       "name": "INK11P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK11P15",
@@ -38711,7 +38761,7 @@
       "translations": {
         "en": {
           "name": "INK11P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38750,7 +38800,7 @@
     {
       "id": "ica-iridea-4383",
       "name": "INK10PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK10PB1002",
@@ -38765,7 +38815,7 @@
       "translations": {
         "en": {
           "name": "INK10PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38804,7 +38854,7 @@
     {
       "id": "ica-iridea-4387",
       "name": "INK11P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK11P40",
@@ -38819,7 +38869,7 @@
       "translations": {
         "en": {
           "name": "INK11P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38858,7 +38908,7 @@
     {
       "id": "ica-iridea-4389",
       "name": "INK11PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK11PB1002",
@@ -38873,7 +38923,7 @@
       "translations": {
         "en": {
           "name": "INK11PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38916,7 +38966,7 @@
     {
       "id": "ica-iridea-4388",
       "name": "INK11P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK11P5",
@@ -38931,7 +38981,7 @@
       "translations": {
         "en": {
           "name": "INK11P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -38970,7 +39020,7 @@
     {
       "id": "ica-iridea-4385",
       "name": "INK11P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK11P2",
@@ -38985,7 +39035,7 @@
       "translations": {
         "en": {
           "name": "INK11P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39024,7 +39074,7 @@
     {
       "id": "ica-iridea-4396",
       "name": "INK11PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK11PB1005",
@@ -39039,7 +39089,7 @@
       "translations": {
         "en": {
           "name": "INK11PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39078,7 +39128,7 @@
     {
       "id": "ica-iridea-4397",
       "name": "INK20P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK20P40",
@@ -39093,7 +39143,7 @@
       "translations": {
         "en": {
           "name": "INK20P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39132,7 +39182,7 @@
     {
       "id": "ica-iridea-4398",
       "name": "INK20P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK20P15",
@@ -39147,7 +39197,7 @@
       "translations": {
         "en": {
           "name": "INK20P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39186,7 +39236,7 @@
     {
       "id": "ica-iridea-4399",
       "name": "INK20P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK20P5",
@@ -39201,7 +39251,7 @@
       "translations": {
         "en": {
           "name": "INK20P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39240,7 +39290,7 @@
     {
       "id": "ica-iridea-4400",
       "name": "INK20P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK20P2",
@@ -39255,7 +39305,7 @@
       "translations": {
         "en": {
           "name": "INK20P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39294,7 +39344,7 @@
     {
       "id": "ica-iridea-4401",
       "name": "INK20PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK20PB1005",
@@ -39309,7 +39359,7 @@
       "translations": {
         "en": {
           "name": "INK20PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39348,7 +39398,7 @@
     {
       "id": "ica-iridea-4402",
       "name": "INK20PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK20PB1002",
@@ -39363,7 +39413,7 @@
       "translations": {
         "en": {
           "name": "INK20PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39402,7 +39452,7 @@
     {
       "id": "ica-iridea-4403",
       "name": "INK30P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK30P40",
@@ -39417,7 +39467,7 @@
       "translations": {
         "en": {
           "name": "INK30P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39456,7 +39506,7 @@
     {
       "id": "ica-iridea-4404",
       "name": "INK30P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK30P15",
@@ -39471,7 +39521,7 @@
       "translations": {
         "en": {
           "name": "INK30P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39510,7 +39560,7 @@
     {
       "id": "ica-iridea-4405",
       "name": "INK30P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK30P5",
@@ -39525,7 +39575,7 @@
       "translations": {
         "en": {
           "name": "INK30P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39564,7 +39614,7 @@
     {
       "id": "ica-iridea-4406",
       "name": "INK30P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK30P2",
@@ -39579,7 +39629,7 @@
       "translations": {
         "en": {
           "name": "INK30P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39618,7 +39668,7 @@
     {
       "id": "ica-iridea-4407",
       "name": "INK30PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK30PB1005",
@@ -39633,7 +39683,7 @@
       "translations": {
         "en": {
           "name": "INK30PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39672,7 +39722,7 @@
     {
       "id": "ica-iridea-4408",
       "name": "INK30PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK30PB1002",
@@ -39687,7 +39737,7 @@
       "translations": {
         "en": {
           "name": "INK30PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39726,7 +39776,7 @@
     {
       "id": "ica-iridea-4409",
       "name": "INK40P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK40P40",
@@ -39741,7 +39791,7 @@
       "translations": {
         "en": {
           "name": "INK40P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39780,7 +39830,7 @@
     {
       "id": "ica-iridea-4410",
       "name": "INK40P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK40P15",
@@ -39795,7 +39845,7 @@
       "translations": {
         "en": {
           "name": "INK40P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39834,7 +39884,7 @@
     {
       "id": "ica-iridea-4411",
       "name": "INK40P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK40P5",
@@ -39849,7 +39899,7 @@
       "translations": {
         "en": {
           "name": "INK40P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39888,7 +39938,7 @@
     {
       "id": "ica-iridea-4412",
       "name": "INK40P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK40P2",
@@ -39903,7 +39953,7 @@
       "translations": {
         "en": {
           "name": "INK40P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39942,7 +39992,7 @@
     {
       "id": "ica-iridea-4413",
       "name": "INK40PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK40PB1005",
@@ -39957,7 +40007,7 @@
       "translations": {
         "en": {
           "name": "INK40PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -39996,7 +40046,7 @@
     {
       "id": "ica-iridea-4414",
       "name": "INK40PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK40PB1002",
@@ -40011,7 +40061,7 @@
       "translations": {
         "en": {
           "name": "INK40PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40050,7 +40100,7 @@
     {
       "id": "ica-iridea-4415",
       "name": "INK50P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK50P40",
@@ -40065,7 +40115,7 @@
       "translations": {
         "en": {
           "name": "INK50P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40104,7 +40154,7 @@
     {
       "id": "ica-iridea-4416",
       "name": "INK50P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK50P15",
@@ -40119,7 +40169,7 @@
       "translations": {
         "en": {
           "name": "INK50P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40158,7 +40208,7 @@
     {
       "id": "ica-iridea-4417",
       "name": "INK50P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK50P5",
@@ -40173,7 +40223,7 @@
       "translations": {
         "en": {
           "name": "INK50P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40212,7 +40262,7 @@
     {
       "id": "ica-iridea-4418",
       "name": "INK50P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK50P2",
@@ -40227,7 +40277,7 @@
       "translations": {
         "en": {
           "name": "INK50P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40266,7 +40316,7 @@
     {
       "id": "ica-iridea-4419",
       "name": "INK50PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK50PB1005",
@@ -40281,7 +40331,7 @@
       "translations": {
         "en": {
           "name": "INK50PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40320,7 +40370,7 @@
     {
       "id": "ica-iridea-4420",
       "name": "INK50PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK50PB1002",
@@ -40335,7 +40385,7 @@
       "translations": {
         "en": {
           "name": "INK50PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40374,7 +40424,7 @@
     {
       "id": "ica-iridea-4421",
       "name": "INK60P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK60P40",
@@ -40389,7 +40439,7 @@
       "translations": {
         "en": {
           "name": "INK60P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40428,7 +40478,7 @@
     {
       "id": "ica-iridea-4422",
       "name": "INK60P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK60P15",
@@ -40443,7 +40493,7 @@
       "translations": {
         "en": {
           "name": "INK60P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40482,7 +40532,7 @@
     {
       "id": "ica-iridea-4423",
       "name": "INK60P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK60P5",
@@ -40497,7 +40547,7 @@
       "translations": {
         "en": {
           "name": "INK60P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40536,7 +40586,7 @@
     {
       "id": "ica-iridea-4424",
       "name": "INK60P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK60P2",
@@ -40551,7 +40601,7 @@
       "translations": {
         "en": {
           "name": "INK60P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40590,7 +40640,7 @@
     {
       "id": "ica-iridea-4425",
       "name": "INK60PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK60PB1005",
@@ -40605,7 +40655,7 @@
       "translations": {
         "en": {
           "name": "INK60PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40644,7 +40694,7 @@
     {
       "id": "ica-iridea-4426",
       "name": "INK60PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK60PB1002",
@@ -40659,7 +40709,7 @@
       "translations": {
         "en": {
           "name": "INK60PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40698,7 +40748,7 @@
     {
       "id": "ica-iridea-4427",
       "name": "INK80P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK80P40",
@@ -40713,7 +40763,7 @@
       "translations": {
         "en": {
           "name": "INK80P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40752,7 +40802,7 @@
     {
       "id": "ica-iridea-4428",
       "name": "INK80P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK80P15",
@@ -40767,7 +40817,7 @@
       "translations": {
         "en": {
           "name": "INK80P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40806,7 +40856,7 @@
     {
       "id": "ica-iridea-4429",
       "name": "INK80P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK80P5",
@@ -40821,7 +40871,7 @@
       "translations": {
         "en": {
           "name": "INK80P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40860,7 +40910,7 @@
     {
       "id": "ica-iridea-4430",
       "name": "INK80P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK80P2",
@@ -40875,7 +40925,7 @@
       "translations": {
         "en": {
           "name": "INK80P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40914,7 +40964,7 @@
     {
       "id": "ica-iridea-4432",
       "name": "INK80PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK80PB1005",
@@ -40929,7 +40979,7 @@
       "translations": {
         "en": {
           "name": "INK80PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -40968,7 +41018,7 @@
     {
       "id": "ica-iridea-4433",
       "name": "INK80PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK80PB1002",
@@ -40983,7 +41033,7 @@
       "translations": {
         "en": {
           "name": "INK80PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41022,7 +41072,7 @@
     {
       "id": "ica-iridea-4434",
       "name": "INK90P40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK90P40",
@@ -41037,7 +41087,7 @@
       "translations": {
         "en": {
           "name": "INK90P40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41076,7 +41126,7 @@
     {
       "id": "ica-iridea-4435",
       "name": "INK90P15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK90P15",
@@ -41091,7 +41141,7 @@
       "translations": {
         "en": {
           "name": "INK90P15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41130,7 +41180,7 @@
     {
       "id": "ica-iridea-4436",
       "name": "INK90P5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK90P5",
@@ -41145,7 +41195,7 @@
       "translations": {
         "en": {
           "name": "INK90P5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41184,7 +41234,7 @@
     {
       "id": "ica-iridea-4437",
       "name": "INK90P2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK90P2",
@@ -41199,7 +41249,7 @@
       "translations": {
         "en": {
           "name": "INK90P2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41238,7 +41288,7 @@
     {
       "id": "ica-iridea-4438",
       "name": "INK90PB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK90PB1005",
@@ -41253,7 +41303,7 @@
       "translations": {
         "en": {
           "name": "INK90PB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41292,7 +41342,7 @@
     {
       "id": "ica-iridea-4439",
       "name": "INK90PB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK90PB1002",
@@ -41307,7 +41357,7 @@
       "translations": {
         "en": {
           "name": "INK90PB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41346,7 +41396,7 @@
     {
       "id": "ica-iridea-4440",
       "name": "INKBP40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INKBP40",
@@ -41361,7 +41411,7 @@
       "translations": {
         "en": {
           "name": "INKBP40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41400,7 +41450,7 @@
     {
       "id": "ica-iridea-4441",
       "name": "INKBP30",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INKBP30",
@@ -41415,7 +41465,7 @@
       "translations": {
         "en": {
           "name": "INKBP30",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41454,7 +41504,7 @@
     {
       "id": "ica-iridea-4442",
       "name": "INKBP20",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INKBP20",
@@ -41469,7 +41519,7 @@
       "translations": {
         "en": {
           "name": "INKBP20",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41508,7 +41558,7 @@
     {
       "id": "ica-iridea-4443",
       "name": "INKBP15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INKBP15",
@@ -41523,7 +41573,7 @@
       "translations": {
         "en": {
           "name": "INKBP15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41562,7 +41612,7 @@
     {
       "id": "ica-iridea-4444",
       "name": "INKBP10",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INKBP10",
@@ -41577,7 +41627,7 @@
       "translations": {
         "en": {
           "name": "INKBP10",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41616,7 +41666,7 @@
     {
       "id": "ica-iridea-4445",
       "name": "INKBP5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INKBP5",
@@ -41631,7 +41681,7 @@
       "translations": {
         "en": {
           "name": "INKBP5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41670,7 +41720,7 @@
     {
       "id": "ica-iridea-4446",
       "name": "INK12S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK12S40",
@@ -41685,7 +41735,7 @@
       "translations": {
         "en": {
           "name": "INK12S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41724,7 +41774,7 @@
     {
       "id": "ica-iridea-4447",
       "name": "INK12S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK12S15",
@@ -41739,7 +41789,7 @@
       "translations": {
         "en": {
           "name": "INK12S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41778,7 +41828,7 @@
     {
       "id": "ica-iridea-4392",
       "name": "INK12S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK12S5",
@@ -41793,7 +41843,7 @@
       "translations": {
         "en": {
           "name": "INK12S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41832,7 +41882,7 @@
     {
       "id": "ica-iridea-4390",
       "name": "INK12S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK12S2",
@@ -41847,7 +41897,7 @@
       "translations": {
         "en": {
           "name": "INK12S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41886,7 +41936,7 @@
     {
       "id": "ica-iridea-4448",
       "name": "INK12SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK12SB1005",
@@ -41901,7 +41951,7 @@
       "translations": {
         "en": {
           "name": "INK12SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41940,7 +41990,7 @@
     {
       "id": "ica-iridea-4449",
       "name": "INK12SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK12SB1002",
@@ -41955,7 +42005,7 @@
       "translations": {
         "en": {
           "name": "INK12SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -41994,7 +42044,7 @@
     {
       "id": "ica-iridea-4450",
       "name": "INK23S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK23S40",
@@ -42009,7 +42059,7 @@
       "translations": {
         "en": {
           "name": "INK23S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42048,7 +42098,7 @@
     {
       "id": "ica-iridea-4451",
       "name": "INK23S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK23S15",
@@ -42063,7 +42113,7 @@
       "translations": {
         "en": {
           "name": "INK23S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42102,7 +42152,7 @@
     {
       "id": "ica-iridea-4452",
       "name": "INK23S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK23S5",
@@ -42117,7 +42167,7 @@
       "translations": {
         "en": {
           "name": "INK23S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42156,7 +42206,7 @@
     {
       "id": "ica-iridea-4454",
       "name": "INK23S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK23S2",
@@ -42171,7 +42221,7 @@
       "translations": {
         "en": {
           "name": "INK23S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42210,7 +42260,7 @@
     {
       "id": "ica-iridea-4453",
       "name": "INK23SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK23SB1005",
@@ -42225,7 +42275,7 @@
       "translations": {
         "en": {
           "name": "INK23SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42264,7 +42314,7 @@
     {
       "id": "ica-iridea-4456",
       "name": "INK23SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK23SB1002",
@@ -42279,7 +42329,7 @@
       "translations": {
         "en": {
           "name": "INK23SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42318,7 +42368,7 @@
     {
       "id": "ica-iridea-4457",
       "name": "INK44S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK44S40",
@@ -42333,7 +42383,7 @@
       "translations": {
         "en": {
           "name": "INK44S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42372,7 +42422,7 @@
     {
       "id": "ica-iridea-4458",
       "name": "INK44S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK44S15",
@@ -42387,7 +42437,7 @@
       "translations": {
         "en": {
           "name": "INK44S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42426,7 +42476,7 @@
     {
       "id": "ica-iridea-4459",
       "name": "INK44S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK44S5",
@@ -42441,7 +42491,7 @@
       "translations": {
         "en": {
           "name": "INK44S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42480,7 +42530,7 @@
     {
       "id": "ica-iridea-4460",
       "name": "INK44S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK44S2",
@@ -42495,7 +42545,7 @@
       "translations": {
         "en": {
           "name": "INK44S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42534,7 +42584,7 @@
     {
       "id": "ica-iridea-4461",
       "name": "INK44SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK44SB1005",
@@ -42549,7 +42599,7 @@
       "translations": {
         "en": {
           "name": "INK44SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42588,7 +42638,7 @@
     {
       "id": "ica-iridea-4462",
       "name": "INK44SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK44SB1002",
@@ -42603,7 +42653,7 @@
       "translations": {
         "en": {
           "name": "INK44SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42642,7 +42692,7 @@
     {
       "id": "ica-iridea-4463",
       "name": "INK47S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK47S40",
@@ -42657,7 +42707,7 @@
       "translations": {
         "en": {
           "name": "INK47S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42696,7 +42746,7 @@
     {
       "id": "ica-iridea-4464",
       "name": "INK47S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK47S15",
@@ -42711,7 +42761,7 @@
       "translations": {
         "en": {
           "name": "INK47S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42750,7 +42800,7 @@
     {
       "id": "ica-iridea-4465",
       "name": "INK47S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK47S5",
@@ -42765,7 +42815,7 @@
       "translations": {
         "en": {
           "name": "INK47S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42804,7 +42854,7 @@
     {
       "id": "ica-iridea-4466",
       "name": "INK47S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK47S2",
@@ -42819,7 +42869,7 @@
       "translations": {
         "en": {
           "name": "INK47S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42858,7 +42908,7 @@
     {
       "id": "ica-iridea-4467",
       "name": "INK47SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK47SB1005",
@@ -42873,7 +42923,7 @@
       "translations": {
         "en": {
           "name": "INK47SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42912,7 +42962,7 @@
     {
       "id": "ica-iridea-4468",
       "name": "INK47SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK47SB1002",
@@ -42927,7 +42977,7 @@
       "translations": {
         "en": {
           "name": "INK47SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -42966,7 +43016,7 @@
     {
       "id": "ica-iridea-4469",
       "name": "INK55S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK55S40",
@@ -42981,7 +43031,7 @@
       "translations": {
         "en": {
           "name": "INK55S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43020,7 +43070,7 @@
     {
       "id": "ica-iridea-4470",
       "name": "INK55S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK55S15",
@@ -43035,7 +43085,7 @@
       "translations": {
         "en": {
           "name": "INK55S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43074,7 +43124,7 @@
     {
       "id": "ica-iridea-4471",
       "name": "INK55S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK55S5",
@@ -43089,7 +43139,7 @@
       "translations": {
         "en": {
           "name": "INK55S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43128,7 +43178,7 @@
     {
       "id": "ica-iridea-4472",
       "name": "INK55S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK55S2",
@@ -43143,7 +43193,7 @@
       "translations": {
         "en": {
           "name": "INK55S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43182,7 +43232,7 @@
     {
       "id": "ica-iridea-4473",
       "name": "INK55SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK55SB1005",
@@ -43197,7 +43247,7 @@
       "translations": {
         "en": {
           "name": "INK55SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43236,7 +43286,7 @@
     {
       "id": "ica-iridea-4474",
       "name": "INK55SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK55SB1002",
@@ -43251,7 +43301,7 @@
       "translations": {
         "en": {
           "name": "INK55SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43290,7 +43340,7 @@
     {
       "id": "ica-iridea-4475",
       "name": "INK57S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK57S40",
@@ -43305,7 +43355,7 @@
       "translations": {
         "en": {
           "name": "INK57S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43344,7 +43394,7 @@
     {
       "id": "ica-iridea-4476",
       "name": "INK57S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK57S15",
@@ -43359,7 +43409,7 @@
       "translations": {
         "en": {
           "name": "INK57S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43398,7 +43448,7 @@
     {
       "id": "ica-iridea-4477",
       "name": "INK57S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK57S5",
@@ -43413,7 +43463,7 @@
       "translations": {
         "en": {
           "name": "INK57S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43452,7 +43502,7 @@
     {
       "id": "ica-iridea-4478",
       "name": "INK57S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK57S2",
@@ -43467,7 +43517,7 @@
       "translations": {
         "en": {
           "name": "INK57S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43506,7 +43556,7 @@
     {
       "id": "ica-iridea-4481",
       "name": "INK57SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK57SB1005",
@@ -43521,7 +43571,7 @@
       "translations": {
         "en": {
           "name": "INK57SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43560,7 +43610,7 @@
     {
       "id": "ica-iridea-4479",
       "name": "INK57SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK57SB1002",
@@ -43575,7 +43625,7 @@
       "translations": {
         "en": {
           "name": "INK57SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43614,7 +43664,7 @@
     {
       "id": "ica-iridea-4480",
       "name": "INK61S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK61S40",
@@ -43629,7 +43679,7 @@
       "translations": {
         "en": {
           "name": "INK61S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43668,7 +43718,7 @@
     {
       "id": "ica-iridea-4482",
       "name": "INK61S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK61S15",
@@ -43683,7 +43733,7 @@
       "translations": {
         "en": {
           "name": "INK61S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43722,7 +43772,7 @@
     {
       "id": "ica-iridea-4483",
       "name": "INK61S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK61S5",
@@ -43737,7 +43787,7 @@
       "translations": {
         "en": {
           "name": "INK61S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43776,7 +43826,7 @@
     {
       "id": "ica-iridea-4484",
       "name": "INK61S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK61S2",
@@ -43791,7 +43841,7 @@
       "translations": {
         "en": {
           "name": "INK61S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43830,7 +43880,7 @@
     {
       "id": "ica-iridea-4485",
       "name": "INK61SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK61SB1005",
@@ -43845,7 +43895,7 @@
       "translations": {
         "en": {
           "name": "INK61SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43884,7 +43934,7 @@
     {
       "id": "ica-iridea-4486",
       "name": "INK61SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK61SB1002",
@@ -43899,7 +43949,7 @@
       "translations": {
         "en": {
           "name": "INK61SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43937,7 +43987,7 @@
     {
       "id": "ica-iridea-4487",
       "name": "INK65S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK65S40",
@@ -43952,7 +44002,7 @@
       "translations": {
         "en": {
           "name": "INK65S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -43991,7 +44041,7 @@
     {
       "id": "ica-iridea-4488",
       "name": "INK65S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK65S15",
@@ -44006,7 +44056,7 @@
       "translations": {
         "en": {
           "name": "INK65S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44045,7 +44095,7 @@
     {
       "id": "ica-iridea-4490",
       "name": "INK65S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK65S5",
@@ -44060,7 +44110,7 @@
       "translations": {
         "en": {
           "name": "INK65S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44099,7 +44149,7 @@
     {
       "id": "ica-iridea-4491",
       "name": "INK65S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK65S2",
@@ -44114,7 +44164,7 @@
       "translations": {
         "en": {
           "name": "INK65S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44153,7 +44203,7 @@
     {
       "id": "ica-iridea-4492",
       "name": "INK65SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK65SB1005",
@@ -44168,7 +44218,7 @@
       "translations": {
         "en": {
           "name": "INK65SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44207,7 +44257,7 @@
     {
       "id": "ica-iridea-4493",
       "name": "INK65SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK65SB1002",
@@ -44222,7 +44272,7 @@
       "translations": {
         "en": {
           "name": "INK65SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44261,7 +44311,7 @@
     {
       "id": "ica-iridea-4494",
       "name": "INK66S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK66S40",
@@ -44276,7 +44326,7 @@
       "translations": {
         "en": {
           "name": "INK66S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44315,7 +44365,7 @@
     {
       "id": "ica-iridea-4495",
       "name": "INK66S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK66S15",
@@ -44330,7 +44380,7 @@
       "translations": {
         "en": {
           "name": "INK66S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44369,7 +44419,7 @@
     {
       "id": "ica-iridea-4496",
       "name": "INK66S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK66S5",
@@ -44384,7 +44434,7 @@
       "translations": {
         "en": {
           "name": "INK66S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44423,7 +44473,7 @@
     {
       "id": "ica-iridea-4497",
       "name": "INK66S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK66S2",
@@ -44438,7 +44488,7 @@
       "translations": {
         "en": {
           "name": "INK66S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44477,7 +44527,7 @@
     {
       "id": "ica-iridea-4498",
       "name": "INK66SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK66SB1005",
@@ -44492,7 +44542,7 @@
       "translations": {
         "en": {
           "name": "INK66SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44531,7 +44581,7 @@
     {
       "id": "ica-iridea-4499",
       "name": "INK66SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK66SB1002",
@@ -44546,7 +44596,7 @@
       "translations": {
         "en": {
           "name": "INK66SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44585,7 +44635,7 @@
     {
       "id": "ica-iridea-4500",
       "name": "INK67S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK67S40",
@@ -44600,7 +44650,7 @@
       "translations": {
         "en": {
           "name": "INK67S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44639,7 +44689,7 @@
     {
       "id": "ica-iridea-4501",
       "name": "INK67S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK67S15",
@@ -44654,7 +44704,7 @@
       "translations": {
         "en": {
           "name": "INK67S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44693,7 +44743,7 @@
     {
       "id": "ica-iridea-4502",
       "name": "INK67S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK67S5",
@@ -44708,7 +44758,7 @@
       "translations": {
         "en": {
           "name": "INK67S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44747,7 +44797,7 @@
     {
       "id": "ica-iridea-4503",
       "name": "INK67S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK67S2",
@@ -44762,7 +44812,7 @@
       "translations": {
         "en": {
           "name": "INK67S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44801,7 +44851,7 @@
     {
       "id": "ica-iridea-4504",
       "name": "INK67SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK67SB1005",
@@ -44816,7 +44866,7 @@
       "translations": {
         "en": {
           "name": "INK67SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44855,7 +44905,7 @@
     {
       "id": "ica-iridea-4505",
       "name": "INK67SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK67SB1002",
@@ -44870,7 +44920,7 @@
       "translations": {
         "en": {
           "name": "INK67SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44909,7 +44959,7 @@
     {
       "id": "ica-iridea-4506",
       "name": "INK81S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK81S40",
@@ -44924,7 +44974,7 @@
       "translations": {
         "en": {
           "name": "INK81S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -44963,7 +45013,7 @@
     {
       "id": "ica-iridea-4507",
       "name": "INK81S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK81S15",
@@ -44978,7 +45028,7 @@
       "translations": {
         "en": {
           "name": "INK81S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45017,7 +45067,7 @@
     {
       "id": "ica-iridea-4508",
       "name": "INK81S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK81S5",
@@ -45032,7 +45082,7 @@
       "translations": {
         "en": {
           "name": "INK81S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45071,7 +45121,7 @@
     {
       "id": "ica-iridea-4509",
       "name": "INK81S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK81S2",
@@ -45086,7 +45136,7 @@
       "translations": {
         "en": {
           "name": "INK81S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45125,7 +45175,7 @@
     {
       "id": "ica-iridea-4510",
       "name": "INK81SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK81SB1005",
@@ -45140,7 +45190,7 @@
       "translations": {
         "en": {
           "name": "INK81SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45179,7 +45229,7 @@
     {
       "id": "ica-iridea-4511",
       "name": "INK81SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK81SB1002",
@@ -45194,7 +45244,7 @@
       "translations": {
         "en": {
           "name": "INK81SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45233,7 +45283,7 @@
     {
       "id": "ica-iridea-4512",
       "name": "INK82S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK82S40",
@@ -45248,7 +45298,7 @@
       "translations": {
         "en": {
           "name": "INK82S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45287,7 +45337,7 @@
     {
       "id": "ica-iridea-4513",
       "name": "INK82S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK82S15",
@@ -45302,7 +45352,7 @@
       "translations": {
         "en": {
           "name": "INK82S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45341,7 +45391,7 @@
     {
       "id": "ica-iridea-4514",
       "name": "INK82S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK82S5",
@@ -45356,7 +45406,7 @@
       "translations": {
         "en": {
           "name": "INK82S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45395,7 +45445,7 @@
     {
       "id": "ica-iridea-4515",
       "name": "INK82S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK82S2",
@@ -45410,7 +45460,7 @@
       "translations": {
         "en": {
           "name": "INK82S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45449,7 +45499,7 @@
     {
       "id": "ica-iridea-4516",
       "name": "INK82SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK82SB1005",
@@ -45464,7 +45514,7 @@
       "translations": {
         "en": {
           "name": "INK82SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45502,7 +45552,7 @@
     {
       "id": "ica-iridea-4517",
       "name": "INK82SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK82SB1002",
@@ -45517,7 +45567,7 @@
       "translations": {
         "en": {
           "name": "INK82SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45556,7 +45606,7 @@
     {
       "id": "ica-iridea-4518",
       "name": "INK83S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK83S40",
@@ -45571,7 +45621,7 @@
       "translations": {
         "en": {
           "name": "INK83S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45610,7 +45660,7 @@
     {
       "id": "ica-iridea-4519",
       "name": "INK83S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK83S15",
@@ -45625,7 +45675,7 @@
       "translations": {
         "en": {
           "name": "INK83S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45664,7 +45714,7 @@
     {
       "id": "ica-iridea-4520",
       "name": "INK83S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK83S5",
@@ -45679,7 +45729,7 @@
       "translations": {
         "en": {
           "name": "INK83S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45718,7 +45768,7 @@
     {
       "id": "ica-iridea-4521",
       "name": "INK86S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK86S40",
@@ -45733,7 +45783,7 @@
       "translations": {
         "en": {
           "name": "INK86S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45772,7 +45822,7 @@
     {
       "id": "ica-iridea-4522",
       "name": "INK86S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK86S15",
@@ -45787,7 +45837,7 @@
       "translations": {
         "en": {
           "name": "INK86S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45826,7 +45876,7 @@
     {
       "id": "ica-iridea-4523",
       "name": "INK86S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK86S5",
@@ -45841,7 +45891,7 @@
       "translations": {
         "en": {
           "name": "INK86S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45880,7 +45930,7 @@
     {
       "id": "ica-iridea-4524",
       "name": "INK86S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK86S2",
@@ -45895,7 +45945,7 @@
       "translations": {
         "en": {
           "name": "INK86S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45934,7 +45984,7 @@
     {
       "id": "ica-iridea-4525",
       "name": "INK86SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK86SB1005",
@@ -45949,7 +45999,7 @@
       "translations": {
         "en": {
           "name": "INK86SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -45988,7 +46038,7 @@
     {
       "id": "ica-iridea-4526",
       "name": "INK86SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK86SB1002",
@@ -46003,7 +46053,7 @@
       "translations": {
         "en": {
           "name": "INK86SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -46042,7 +46092,7 @@
     {
       "id": "ica-iridea-4527",
       "name": "INK88S40",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK88S40",
@@ -46057,7 +46107,7 @@
       "translations": {
         "en": {
           "name": "INK88S40",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -46096,7 +46146,7 @@
     {
       "id": "ica-iridea-4528",
       "name": "INK88S15",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK88S15",
@@ -46111,7 +46161,7 @@
       "translations": {
         "en": {
           "name": "INK88S15",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -46150,7 +46200,7 @@
     {
       "id": "ica-iridea-4529",
       "name": "INK88S5",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK88S5",
@@ -46165,7 +46215,7 @@
       "translations": {
         "en": {
           "name": "INK88S5",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -46204,7 +46254,7 @@
     {
       "id": "ica-iridea-4530",
       "name": "INK88S2",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK88S2",
@@ -46219,7 +46269,7 @@
       "translations": {
         "en": {
           "name": "INK88S2",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -46258,7 +46308,7 @@
     {
       "id": "ica-iridea-4531",
       "name": "INK88SB1005",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK88SB1005",
@@ -46273,7 +46323,7 @@
       "translations": {
         "en": {
           "name": "INK88SB1005",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
@@ -46312,7 +46362,7 @@
     {
       "id": "ica-iridea-4532",
       "name": "INK88SB1002",
-      "category": "maderas",
+      "category": "madera-entintada",
       "family": "Madera entintada",
       "brand": "ICA",
       "code": "INK88SB1002",
@@ -46327,7 +46377,7 @@
       "translations": {
         "en": {
           "name": "INK88SB1002",
-          "category": "Solid wood",
+          "category": "Stained wood",
           "family": "Stained wood",
           "finish": "Pastel stain",
           "description": "Stained wood reference from the ICA Iridea Color chart.",
