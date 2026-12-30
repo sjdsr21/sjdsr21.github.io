@@ -228,7 +228,7 @@
     {
       "id": "catalogo",
       "nombre": "Tienda",
-      "url": "index.html",
+      "url": "/tienda",
       "texto": "Piezas de diseño propio. Consulta sus variantes; confirma la disponibilidad con nosotros."
     },
     {
@@ -287,7 +287,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=base-laptop-alta",
+      "url": "/tienda?pieza=base-laptop-alta",
       "materiales": [
         "Samán",
         "Pino"
@@ -326,7 +326,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=base-laptop-baja",
+      "url": "/tienda?pieza=base-laptop-baja",
       "materiales": [
         "Samán",
         "Apamate"
@@ -395,7 +395,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=tabla-picar",
+      "url": "/tienda?pieza=tabla-picar",
       "materiales": [
         "Teca",
         "Puy",
@@ -459,7 +459,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=butcher-block-l",
+      "url": "/tienda?pieza=butcher-block-l",
       "materiales": [
         "Teca"
       ],
@@ -492,7 +492,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=comedero-pequeno",
+      "url": "/tienda?pieza=comedero-pequeno",
       "materiales": [
         "Apamate, Puy"
       ],
@@ -526,7 +526,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=gancho-pared",
+      "url": "/tienda?pieza=gancho-pared",
       "materiales": [
         "Samán"
       ],
@@ -566,7 +566,7 @@
         }
       ],
       "plazo": "4 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=tumbona",
+      "url": "/tienda?pieza=tumbona",
       "materiales": [
         "Pino",
         "Teca"
@@ -615,7 +615,7 @@
         }
       ],
       "plazo": "Confirma la disponibilidad con nosotros",
-      "url": "index.html?pieza=bases-foto",
+      "url": "/tienda?pieza=bases-foto",
       "materiales": [
         "Pino",
         "Samán"
@@ -664,7 +664,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=espejo-bano",
+      "url": "/tienda?pieza=espejo-bano",
       "materiales": [
         "Pino"
       ],
@@ -700,7 +700,7 @@
         }
       ],
       "plazo": "3 semanas estimadas, según nuestra agenda",
-      "url": "index.html?pieza=toallero-bano",
+      "url": "/tienda?pieza=toallero-bano",
       "materiales": [
         "Pino"
       ],

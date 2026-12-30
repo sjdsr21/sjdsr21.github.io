@@ -1,1 +1,1 @@
-export function enlaceFicha(e){const o=/^(producto|trabajo):([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(e?.id||"");return!o||e.tipo!==o[1]?null:o[1]==="producto"?"index.html?pieza="+encodeURIComponent(o[2]):"trabajo.html?id="+encodeURIComponent(o[2])}
+export function enlaceFicha(e){const o=/^(producto|trabajo):([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(e?.id||"");return!o||e.tipo!==o[1]?null:o[1]==="producto"?"/tienda?pieza="+encodeURIComponent(o[2]):"trabajo.html?id="+encodeURIComponent(o[2])}
